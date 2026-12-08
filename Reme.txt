@@ -1,0 +1,31 @@
+my-ads-website/
+│
+├── config/
+│   └── db.php                # ไฟล์เชื่อมต่อฐานข้อมูล PDO
+├── assets/
+│   ├── css/
+│   │   └── style.css         # ดีไซน์หน้าเว็บ (ใช้ Bootstrap 5 ช่วยให้จัดหน้าสวยงาม)
+│   └── js/
+│   │   └── main.js           # JavaScript ควบคุม Slider และ Interactive ต่างๆ
+│
+├── index.php                 # หน้าแรก (แสดงผลตามรูปตัวอย่าง)
+├── product-detail.php        # หน้าดูรายละเอียดสินค้า/โปรโมชั่น
+│
+└── admin/                    # ระบบหลังร้าน (Admin Panel)
+    ├── login.php             # หน้าเข้าสู่ระบบแอดมิน
+    ├── dashboard.php         # หน้าหลักหลังร้าน
+    ├── banners.php           # จัดการแบนเนอร์หน้าแรก (เพิ่ม/ลบ/แก้ไข)
+    ├── categories.php        # จัดการหมวดหมู่
+    └── products.php          # จัดการรายการสินค้า/โปรโมชั่น
+
+
+
+
+**********************************************
+ล็อกอินด้วย Username: admin และ Password: admin
+
+
+setup_admin.php  แอด  admin กรณี เข้า แอดมินไม่ได้ 
+
+
+******ไฟล์นี้ผ่านเบราว์เซอร์เพียงครั้งเดียว (เช่น http://localhost/ads-website/init_db.php) เพื่อสร้างฐานข้อมูล

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="300" viewBox="0 0 300 300" role="img" aria-label="Big Cat logo animation">
+<defs><filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#102d68" flood-opacity=".2"/></filter><radialGradient id="halo"><stop stop-color="#ffb72b" stop-opacity=".32"/><stop offset="1" stop-color="#ffb72b" stop-opacity="0"/></radialGradient></defs>
+<style>.logo{transform-origin:150px 150px;animation:float 3.2s ease-in-out infinite;filter:url(#shadow)}.halo{transform-origin:150px 150px;animation:halo 3.2s ease-in-out infinite alternate}.spark{transform-origin:center;animation:spark 2.4s ease-in-out infinite alternate}.s2{animation-delay:.6s}@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(-1deg)}}@keyframes halo{to{transform:scale(1.08);opacity:.55}}@keyframes spark{from{opacity:.25;transform:scale(.75)}to{opacity:1;transform:scale(1.15)}}@media(prefers-reduced-motion:reduce){.logo,.halo,.spark{animation:none}}</style>
+<circle class="halo" cx="150" cy="150" r="144" fill="url(#halo)"/>
+<g class="logo"><image x="12" y="12" width="276" height="276" preserveAspectRatio="xMidYMid meet" xlink:href="BC%20Big%20Cat%20Logo.jpg"/></g>
+<path class="spark" d="M40 70l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#ffb72b"/><path class="spark s2" d="M258 207l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#f36b17"/>
+</svg>

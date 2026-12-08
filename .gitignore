@@ -1,0 +1,11 @@
+vendor/
+uploads/
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+index[0-9]*.php
+index_*test*.php
+*test*.php
+.env
+*.key
