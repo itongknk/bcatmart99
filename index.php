@@ -494,7 +494,7 @@ if (is_dir($videoDir)) {
         <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-none py-2 mb-0">
             <div class="container">
                 <!-- โลโก้และชื่อเว็บ -->
-                <a class="navbar-brand fw-bold d-flex align-items-center text-white text-decoration-none me-1 me-lg-3 flex-grow-1 flex-lg-grow-0 overflow-hidden" href="index.php" style="min-width: 0;">
+                <a class="navbar-brand fw-bold d-flex align-items-center text-white text-decoration-none me-1 me-lg-3 flex-grow-1 flex-lg-grow-0 " href="index.php" style="min-width: 0;">
                     <?php if (!empty($siteLogo)): ?>
                         <img src="<?= htmlspecialchars($siteLogo) ?>" height="30" class="me-1 me-sm-2 rounded bg-white p-1 flex-shrink-0" alt="Logo">
                     <?php else: ?>

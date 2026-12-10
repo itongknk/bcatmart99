@@ -391,7 +391,7 @@ if ($next_month > 12) {
             <a href="jobs.php" class="list-group-item list-group-item-action py-3 fw-semibold text-primary">ตำแหน่งงานที่เปิดรับ</a>
             <a href="jobs.php?tab=events" class="list-group-item list-group-item-action py-3 fw-semibold">ปฏิทินกิจกรรม</a>
             <a href="galleries.php" class="list-group-item list-group-item-action py-3 fw-semibold">แกลเลอรี่บรรยากาศการทำงาน</a>
-            <a href="hr/login.php" class="list-group-item list-group-item-action py-3 fw-semibold text-primary bg-light mt-3 rounded">เข้าสู่ระบบ HR Portal</a>
+            <a href="admin/login.php" class="list-group-item list-group-item-action py-3 fw-semibold text-primary bg-light mt-3 rounded">เข้าสู่ระบบ HR Portal</a>
         </div>
     </div>
 </div>

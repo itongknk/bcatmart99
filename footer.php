@@ -135,7 +135,7 @@ $locationSectionUrl = 'history.php#network-map';
                     <li><a href="<?= $footerEsc($footerUrl($child['url'] ?? '#')) ?>"<?= preg_match('/^https?:\/\//i', (string)($child['url'] ?? '')) ? ' target="_blank" rel="noopener noreferrer"' : '' ?>><?= $footerEsc($child['name'] ?? '') ?></a></li>
                   <?php endforeach; ?>
                   <?php if ($isHrColumn): ?>
-                    <li><a href="<?= $footerEsc($footerUrl('hr/login.php')) ?>">HR Portal / เข้าสู่ระบบ</a></li>
+                    <li><a href="<?= $footerEsc($footerUrl('admin/login.php')) ?>">HR Portal / เข้าสู่ระบบ</a></li>
                   <?php endif; ?>
                 </ul>
               <?php endif; ?>
